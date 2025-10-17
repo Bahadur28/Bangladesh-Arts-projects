@@ -1,0 +1,290 @@
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .art-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+            width: 100%;
+        }
+
+        .art-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .art-container:hover {
+            transform: translateY(-10px);
+        }
+
+        .art-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #ffeb3b;
+        }
+
+        /* flag of Bangladesh */
+        .bangladesh-flag {
+            width: 250px;
+            height: 150px;
+            background: #006a4e;
+            position: relative;
+            margin: 0 auto;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .bangladesh-flag::before {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: #f42a41;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Map of Bangladesh */
+        .bangladesh-map {
+            width: 200px;
+            height: 200px;
+            position: relative;
+            margin: 0 auto;
+        }
+
+        .map-body {
+            width: 180px;
+            height: 160px;
+            background: #006a4e;
+            border-radius: 45% 55% 40% 60% / 50% 50% 50% 50%;
+            position: absolute;
+            top: 20px;
+            left: 10px;
+            box-shadow: 0 0 0 5px #f42a41;
+        }
+
+        .rivers {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .river {
+            position: absolute;
+            background: #1a75ff;
+            border-radius: 50%;
+        }
+
+        .river-1 {
+            width: 15px;
+            height: 60px;
+            top: 70px;
+            left: 80px;
+        }
+
+        .river-2 {
+            width: 10px;
+            height: 40px;
+            top: 90px;
+            left: 110px;
+        }
+
+        /* Bengali Alphabet*/
+        .bangla-text {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ffeb3b;
+            text-shadow: 3px 3px 0 #f42a41, 6px 6px 0 rgba(0, 106, 78, 0.7);
+            margin: 20px 0;
+        }
+
+        /* sun */
+        .sun {
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, #ffeb3b, #ff9800);
+            border-radius: 50%;
+            margin: 20px auto;
+            position: relative;
+            box-shadow: 0 0 30px #ff9800;
+            animation: rotate 10s linear infinite;
+        }
+
+        .sun-ray {
+            position: absolute;
+            background: #ffeb3b;
+            width: 120px;
+            height: 8px;
+            top: 46px;
+            left: -10px;
+            border-radius: 4px;
+        }
+
+        .sun-ray:nth-child(2) { transform: rotate(45deg); }
+        .sun-ray:nth-child(3) { transform: rotate(90deg); }
+        .sun-ray:nth-child(4) { transform: rotate(135deg); }
+        .sun-ray:nth-child(5) { transform: rotate(180deg); }
+        .sun-ray:nth-child(6) { transform: rotate(225deg); }
+        .sun-ray:nth-child(7) { transform: rotate(270deg); }
+        .sun-ray:nth-child(8) { transform: rotate(315deg); }
+
+        /* Lotus flower */
+        .lotus {
+            width: 120px;
+            height: 120px;
+            position: relative;
+            margin: 20px auto;
+        }
+
+        .petal {
+            position: absolute;
+            width: 40px;
+            height: 60px;
+            background: #ff4081;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            top: 30px;
+            left: 40px;
+            transform-origin: bottom center;
+        }
+
+        .petal:nth-child(1) { transform: rotate(0deg); }
+        .petal:nth-child(2) { transform: rotate(45deg); }
+        .petal:nth-child(3) { transform: rotate(90deg); }
+        .petal:nth-child(4) { transform: rotate(135deg); }
+        .petal:nth-child(5) { transform: rotate(180deg); }
+        .petal:nth-child(6) { transform: rotate(225deg); }
+        .petal:nth-child(7) { transform: rotate(270deg); }
+        .petal:nth-child(8) { transform: rotate(315deg); }
+
+        .center {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: #ffeb3b;
+            border-radius: 50%;
+            top: 45px;
+            left: 45px;
+            z-index: 2;
+        }
+
+        /* boat */
+        .boat {
+            width: 150px;
+            height: 80px;
+            position: relative;
+            margin: 30px auto;
+        }
+
+        .boat-body {
+            width: 150px;
+            height: 40px;
+            background: #8d6e63;
+            border-radius: 50% 50% 0 0;
+            position: absolute;
+            bottom: 0;
+        }
+
+        .mast {
+            width: 5px;
+            height: 60px;
+            background: #5d4037;
+            position: absolute;
+            bottom: 40px;
+            left: 75px;
+        }
+
+        .sail {
+            width: 0;
+            height: 0;
+            border-left: 40px solid transparent;
+            border-right: 10px solid transparent;
+            border-bottom: 50px solid #ffffff;
+            position: absolute;
+            bottom: 40px;
+            left: 35px;
+        }
+
+        /* animation */
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .code-info {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            text-align: left;
+            max-width: 800px;
+        }
+
+        .code-info h3 {
+            color: #ffeb3b;
+            margin-bottom: 10px;
+        }
+
+        .code-info ul {
+            padding-left: 20px;
+        }
+
+        .code-info li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
